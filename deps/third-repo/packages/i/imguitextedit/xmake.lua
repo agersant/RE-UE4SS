@@ -2,7 +2,7 @@ package("ImGuiTextEdit")
     add_urls("git@github.com:UE4SS-RE/ImGuiColorTextEdit.git")
     add_urls("https://github.com/UE4SS-RE/ImGuiColorTextEdit.git")
 
-    add_versions("v1.0", "master")
+    add_versions("v1.0", "af7821926251feca84e35f8fa83eee84dae90424")
 
     add_deps("cmake", "imgui v1.89")
 
